@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Node
+node_modules/
+.next/
+out/
+build/
+.vercel
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data
+# climate-resilience/data/historical_weather.csv # Usually ignored, but keeping for hackathon demo convenience
